@@ -35,12 +35,15 @@
 
 <!-- ④ 씨앗이 에이전트 -->
 <h3>🌱 씨앗이 에이전트</h3>
-<p><sub>직접 만든 캐릭터 '씨앗이'의 게임과, 콘텐츠 제작을 나눠 맡는 에이전트 팀이에요.</sub></p>
+<p><sub>직접 만든 캐릭터 '씨앗이'의 게임, 콘텐츠 제작을 나눠 맡는 에이전트 팀, 그리고 AI로 만든 애니메이션이에요.</sub></p>
 
 <table>
 <tr>
 <td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/Jg8JDTJ4hMDtnFwD56kwwJ"><img src="assets/seedi-game.gif" width="100%" alt="씨앗이 우체국 — 씨앗이와 대화하고, 편지를 만나는 작은 우체국 게임 — 게임 해보기" /></a></td>
 <td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/9wFAfdGAk3rWKvuLYFher7"><img src="assets/seedi-company.png" width="100%" alt="씨앗이 컴퍼니 상황판 — 반복되는 대본·홍보 초안 작업을 AI 에이전트와 — 상황판 열기" /></a></td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top"><a href="assets/seedi-animation.mp4"><img src="assets/seedi-animation.png" width="49%" alt="씨앗이 애니메이션 — 엄마가 밤새 만든 가방이 터졌다 · 세로형 숏폼 — 영상 보기" /></a></td>
 </tr>
 </table>
 
