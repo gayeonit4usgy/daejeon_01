@@ -33,6 +33,18 @@
 
 <br /><br />
 
+<!-- ③-2 광고·콘텐츠 에이전트 -->
+<h3>🎬 광고·콘텐츠 에이전트 팀</h3>
+<p><sub>디렉터 한 명이 역할 11개를 필요할 때만 불러 광고에서 카드뉴스·릴스까지 만드는 에이전트 팀 운영 지침이에요.</sub></p>
+
+<table>
+<tr>
+<td colspan="2" align="center" valign="top"><a href="https://claude.ai/artifact/LN7bEdGyUvD7sqcKynWzwu"><img src="assets/ad-content-agent-team.png" width="49%" alt="광고·콘텐츠 에이전트 팀 — 디렉터 1명 · 역할 11개로 리서치부터 소재·검수까지 — 팀 구조 보기" /></a></td>
+</tr>
+</table>
+
+<br /><br />
+
 <!-- ④ 씨앗이 에이전트 -->
 <h3>🌱 씨앗이 에이전트</h3>
 <p><sub>직접 만든 캐릭터 '씨앗이'의 게임, 콘텐츠 제작을 나눠 맡는 에이전트 팀, 그리고 AI로 만든 애니메이션이에요.</sub></p>
