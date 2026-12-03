@@ -27,7 +27,7 @@
 <td width="50%" align="center" valign="top"><a href="https://claude.ai/artifact/3Hs77KExBW3VhXk7jLfmrn"><img src="assets/popup-radar-deck.png" width="100%" alt="팝업 레이더 발표 — 조사·정리 4시간에서 1시간으로, 왜 만들었고 어떻게 쓰는지 — 발표 보기" /></a></td>
 </tr>
 <tr>
-<td colspan="2" align="center" valign="top"><a href="mvp/medicube/"><img src="assets/medicube-mvp.png" width="49%" alt="메디큐브 경쟁사 리서치 MVP — 손으로 하던 아침 조사를 AI 에이전트로 줄이기. — 폴더 보기" /></a></td>
+<td colspan="2" align="center" valign="top"><a href="https://claude.ai/artifact/L8GyhAepAHjQ3w1wwRa75J"><img src="assets/medicube-mvp.png" width="49%" alt="메디큐브 경쟁사 리서치 MVP — 손으로 하던 아침 조사를 AI 에이전트로 줄이기. — MVP 보기" /></a></td>
 </tr>
 </table>
 
